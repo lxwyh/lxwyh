@@ -1,5 +1,7 @@
 ## Hi, I'm Wangyunhan 👋
 
+![Typing animation: Beihang University, AI infrastructure, LLM serving, and inference optimization](https://readme-typing-svg.demolab.com/?lines=Beihang+University;Exploring+AI+Infrastructure;Learning+LLM+Serving;Focused+on+Inference+Optimization&center=false&width=500)
+
 北京航空航天大学 · Beihang University
 
 ### 🔭 近期关注 · Current Focus
